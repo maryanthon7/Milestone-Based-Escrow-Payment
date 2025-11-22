@@ -509,7 +509,6 @@
     (ok amount)
   )
 )
-
 ;; Helper to check if all milestones are paid
 (define-private (check-project-completion (project-id uint))
   (match (map-get? projects { project-id: project-id })
