@@ -88,7 +88,6 @@
   { project-id: uint, milestone-index: uint }
   { milestone-id: uint }
 )
-
 ;; Store dispute details
 (define-map disputes
   { dispute-id: uint }
