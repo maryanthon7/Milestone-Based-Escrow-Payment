@@ -423,7 +423,6 @@
     (ok true)
   )
 )
-
 ;; Reject milestone
 (define-public (reject-milestone
   (milestone-id uint)
