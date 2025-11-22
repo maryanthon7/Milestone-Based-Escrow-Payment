@@ -361,7 +361,6 @@
     (ok true)
   )
 )
-
 ;; Submit milestone completion
 (define-public (submit-milestone
   (milestone-id uint)
