@@ -575,7 +575,6 @@
     (ok new-dispute-id)
   )
 )
-
 ;; Resolve dispute (arbiter only)
 (define-public (resolve-dispute
   (dispute-id uint)
