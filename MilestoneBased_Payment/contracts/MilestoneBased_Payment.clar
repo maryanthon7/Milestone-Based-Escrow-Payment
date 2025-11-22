@@ -195,7 +195,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new project
 (define-public (create-project
   (contractor principal)
