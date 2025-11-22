@@ -621,7 +621,6 @@
     (ok true)
   )
 )
-
 ;; Cancel project (only if no milestones paid yet)
 (define-public (cancel-project (project-id uint))
   (let
